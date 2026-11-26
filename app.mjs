@@ -3,6 +3,9 @@ import {MediaSession} from './media.mjs';
 const platform = window.Capacitor?.getPlatform?.();
 const nativeMobile = platform === 'android' || platform === 'ios';
 const nativeSpeech = nativeMobile && window.Capacitor.Plugins.TextToSpeech;
+const iosWeb = !nativeMobile && (/iPhone|iPad|iPod/.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+let lessonAudio = {};
 let deviceVoices = [];
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
@@ -115,6 +118,7 @@ if(nativeMobile){
   };
 }
 const media=new MediaSession(window,{
+  clipFor: text => Object.hasOwn(lessonAudio, text) ? lessonAudio[text] : null,
   nativeSpeech: nativeSpeech && {engine:nativeSpeech, voices:()=>deviceVoices},
   status:notify,
   play:text=>$('play-status').textContent=text,
@@ -137,7 +141,7 @@ function renderPractice(){
 function updateWeak(){const yes=state.weak.includes(current()?.id);$('weak').textContent=yes?'복습에 담김':'복습에 담기';$('weak').setAttribute('aria-pressed',String(yes));}
 function move(delta){media.leave();pos=Math.max(0,pos+delta);renderPractice();window.scrollTo({top:0,behavior:'instant'});$('main').focus({preventScroll:true});}
 function evaluate(){const x=current();if(!x)return;try{const result=compareWords(x.en,$('transcript').value);state.scores[x.id]=result.score;if(result.score<85){if(!state.weak.includes(x.id))state.weak.push(x.id);const prev=state.reviews[x.id];state.reviews[x.id]=prev?{...prev,due:Math.min(Date.now(),prev.due)}:{due:Date.now(),last:0,interval:0,reps:0,lapses:0};}save();updateWeak();renderStats();const strong=el('strong',`단어 일치율 ${result.score}%`);const diff=el('div',null,'diff');for(const c of result.changes){let text=c.expected;if(c.type==='missing')text=`빠짐: ${c.expected}`;if(c.type==='replace')text=`${c.actual} → ${c.expected}`;if(c.type==='extra')text=`추가: ${c.actual}`;diff.append(el('span',text,c.type));}const missed=result.changes.filter(c=>c.type==='missing'||c.type==='replace').map(c=>c.expected);const detail=el('p',result.score<85?`복습에 담았어요. ${missed.length?'다시 연습할 단어: '+[...new Set(missed)].join(', '):'불필요하게 추가된 단어를 확인해 보세요.'}`:'문장의 단어를 잘 재현했어요. 녹음을 원음과 비교해 리듬도 확인하세요.');$('result').replaceChildren(strong,diff,detail);}catch(e){notify(e.message);}}
-function voices(){const select=$('voice'),synth=window.speechSynthesis;select.replaceChildren(new Option('기본 영어 음성',''));if(nativeSpeech||synth)(nativeSpeech?deviceVoices.filter(v=>v.localService):synth.getVoices()).filter(v=>/^en([-_]|$)/i.test(v.lang)).forEach(v=>select.add(new Option(`${v.name} · ${v.lang}${v.localService?' · 기기 음성':''}`,v.voiceURI||v.name)));if([...select.options].some(o=>o.value===state.settings.voice))select.value=state.settings.voice;}
+function voices(){const select=$('voice'),synth=window.speechSynthesis;select.replaceChildren(new Option(iosWeb?'기본 영어 음성 · 내장 듣기':'기본 영어 음성',''));if(nativeSpeech||synth)(nativeSpeech?deviceVoices.filter(v=>v.localService):synth.getVoices()).filter(v=>/^en([-_]|$)/i.test(v.lang)).forEach(v=>select.add(new Option(`${v.name} · ${v.lang}${v.localService?' · 기기 음성':''}`,v.voiceURI||v.name)));if([...select.options].some(o=>o.value===state.settings.voice))select.value=state.settings.voice;}
 function openSpeaking(){media.leave();speakingDay=state.selectedDay;timerLeft=60;activeTimer=false;$('speaking-clock').textContent='01:00';$('speaking-timer').textContent='60초 연습 시작';$('speaking-question').textContent=lesson().speaking;$('speaking-guide').textContent=lesson().guide;$('speaking-day').textContent=`DAY ${String(speakingDay).padStart(2,'0')} · 나의 답변 노트`;$('speaking-note').value=state.speakingNotes[speakingDay]||'';$('note-status').textContent=storageBlocked?'기록 저장이 중지되었습니다. 작성한 메모는 설정에서 백업하세요.':'메모는 이 기기에 자동 저장되며 백업에도 포함됩니다.';showView('speaking');}
 async function readJSON(file){if(!file)throw new Error('파일을 선택하세요.');if(file.size>5*1024*1024)throw new Error('JSON 파일은 5MB 이하로 가져오세요.');try{return JSON.parse(await file.text());}catch{throw new Error('JSON 문법을 확인하세요. 코드 블록 표시 없이 JSON만 저장해야 합니다.');}}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>showView(b.dataset.view));
@@ -225,5 +229,11 @@ try{
   validatePlan(plan,seed);
   $('course-heading').textContent=`나의 ${plan.length}일 여정`;$('journey-heading').textContent=`${plan.length}일 학습 여정`;$('sidebar-course').textContent=`B2–C1 · ${plan.length}일 코스`;
   $('course-stage').replaceChildren(...Array.from({length:Math.ceil(plan.length/30)},(_,i)=>new Option(`${i===0?'기본 표현':i===1?'상황별 확장':`확장 ${i}`} · ${i*30+1}–${Math.min((i+1)*30,plan.length)}일`,String(i))));
+  if (iosWeb) {
+    try {
+      const clips = await fetch('./lesson-audio.json');
+      if (clips.ok) lessonAudio = await clips.json();
+    } catch { /* Device speech remains available if the download is interrupted. */ }
+  }
   loadState();voices();window.speechSynthesis?.addEventListener('voiceschanged',voices);$('loading').hidden=true;showView('today',{focus:false});setupOffline();
 }catch(error){$('loading').hidden=true;$('load-error').hidden=false;$('load-error-text').textContent=`${error.message} ZIP을 푼 뒤 HTTP 서버 또는 배포된 HTTPS 주소로 열어주세요. 파일을 직접 여는 방식은 지원하지 않습니다.`;document.querySelectorAll('[data-view]').forEach(b=>b.disabled=true);}

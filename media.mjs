@@ -3,13 +3,24 @@ export class MediaSession {
   constructor(env, callbacks={}) { this.env=env; this.cb=callbacks; this.epoch=0; this.speechEpoch=0; this.pending=false; this.rec=null; this.stream=null; this.recognition=null; this.url=null; }
   notify(message) { this.cb.status?.(message); }
   clearAudio() { if(this.url) this.env.URL.revokeObjectURL(this.url); this.url=null; this.cb.audio?.(null); }
-  stopSpeech() { if(this.cb.nativeSpeech && this.utterance)this.cb.nativeSpeech.engine.stop().catch(()=>{}); this.speechEpoch++; this.env.clearTimeout(this.repeatTimer); this.env.speechSynthesis?.cancel(); this.utterance=null; this.cb.play?.(''); }
+  stopSpeech() {
+    if (this.player) {
+      this.player.onended = this.player.onerror = null;
+      this.player.pause();
+      this.player = null;
+    }
+    if(this.cb.nativeSpeech && this.utterance)this.cb.nativeSpeech.engine.stop().catch(()=>{}); this.speechEpoch++; this.env.clearTimeout(this.repeatTimer); if(this.utterance && !this.cb.nativeSpeech)this.env.speechSynthesis?.cancel(); this.utterance=null; this.cb.play?.(''); }
   stopRecognition() { const r=this.recognition; this.recognition=null; if(r){r.onresult=r.onerror=r.onend=null;try{r.abort();}catch{}} this.cb.recognition?.(false); }
   cancelRecording() { this.epoch++; this.pending=false; this.env.clearTimeout(this.recordTimer); const r=this.rec; this.rec=null; if(r){r.onstop=r.ondataavailable=r.onerror=null;try{if(r.state!=='inactive')r.stop();}catch{}} this.stream?.getTracks().forEach(t=>t.stop());this.stream=null;this.cb.recording?.(false,false); }
   leave() {this.stopSpeech();this.stopRecognition();this.cancelRecording();this.clearAudio();}
   pauseForBackground() {this.stopSpeech();this.stopRecognition();if(this.pending)this.cancelRecording();else this.endRecording();}
   speak(text,{speed=.9,rate=speed,voice='',count=1,gap=2}={}) {
     this.stopSpeech();this.stopRecognition();this.cancelRecording();
+    const clip = !voice && this.cb.clipFor?.(text);
+    if (clip) {
+      this.playClip(clip, rate, count, gap);
+      return;
+    }
     const synth=this.env.speechSynthesis, Utterance=this.env.SpeechSynthesisUtterance;
     const native=this.cb.nativeSpeech;
     if(!native&&(!synth||!Utterance)){this.notify('이 브라우저는 영어 읽기를 지원하지 않습니다.');return;}
@@ -38,6 +49,34 @@ export class MediaSession {
       }
       try{synth.speak(u);}catch{this.notify('영어 음성 재생을 시작하지 못했습니다.');}
     };run(count);
+  }
+  playClip(clip, rate, count, gap) {
+    const player = new this.env.Audio('data:audio/mpeg;base64,' + clip);
+    this.player = player;
+    player.playbackRate = rate;
+    let iteration = 0;
+    const fail = () => {
+      if (this.player !== player) return;
+      this.stopSpeech();
+      this.cb.play?.('재생 실패');
+      this.notify('내장 음성을 재생하지 못했습니다. 설정에서 다른 영어 음성을 선택해 보세요.');
+    };
+    const play = () => {
+      if (this.player !== player) return;
+      this.cb.play?.(`재생 ${++iteration} / ${count}`);
+      player.play().catch(fail);
+    };
+    player.onerror = fail;
+    player.onended = () => {
+      if (iteration === count) {
+        this.player = null;
+        this.cb.play?.('재생 완료');
+      } else {
+        this.cb.play?.('잠시 쉬어가세요');
+        this.repeatTimer = this.env.setTimeout(play, gap * 1000);
+      }
+    };
+    play();
   }
   async startRecording() {
     if(this.pending||this.rec)return;

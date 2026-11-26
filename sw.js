@@ -1,7 +1,7 @@
-const VERSION = '3e22a6cf454aff53';
+const VERSION = 'ec42f0519c557fd5';
 const PREFIX = 'shadowlab:' + self.registration.scope + ':';
 const CACHE = PREFIX + VERSION;
-const FILES = ['./index.html','./styles.css','./app.mjs','./core.mjs','./media.mjs','./content.json','./plan.json','./manifest.json','./icon-192.png','./icon-512.png','./content-template.json'];
+const FILES = ['./index.html','./styles.css','./lesson-audio.json','./app.mjs','./core.mjs','./media.mjs','./content.json','./plan.json','./manifest.json','./icon-192.png','./icon-512.png','./content-template.json'];
 const url = name => new URL(name, self.registration.scope).href;
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(name => new Request(url(name),{cache:'reload'})))));
