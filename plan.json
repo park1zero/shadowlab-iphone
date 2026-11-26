@@ -1,0 +1,722 @@
+[
+  {
+    "day": 1,
+    "title": "한 호흡으로 자기 생각 전달하기",
+    "ids": [
+      "original-01",
+      "original-05",
+      "original-11",
+      "original-17"
+    ],
+    "speaking": "Explain a control engineering challenge.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 2,
+    "title": "접속사 앞에서 자연스럽게 쉬기",
+    "ids": [
+      "original-02",
+      "original-06",
+      "original-23",
+      "original-14"
+    ],
+    "speaking": "Disagree with a technical proposal.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 3,
+    "title": "강세로 중요한 단어 전달하기",
+    "ids": [
+      "original-03",
+      "original-18",
+      "original-21",
+      "original-24"
+    ],
+    "speaking": "Why are you considering a career move?",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 4,
+    "title": "계획과 실제 결과 대비하기",
+    "ids": [
+      "original-08",
+      "original-04",
+      "original-12",
+      "original-25"
+    ],
+    "speaking": "Describe your current responsibilities.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 5,
+    "title": "30초 자기소개 만들기",
+    "ids": [
+      "original-10",
+      "original-15",
+      "original-19",
+      "original-26"
+    ],
+    "speaking": "Describe a difficult problem you solved.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 6,
+    "title": "한 가지 경험에 이유 덧붙이기",
+    "ids": [
+      "original-07",
+      "daily-19",
+      "original-13",
+      "tech-01"
+    ],
+    "speaking": "Explain why you would identify a system before tuning a controller.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 7,
+    "title": "과거와 현재의 습관 비교하기",
+    "ids": [
+      "original-09",
+      "daily-20",
+      "original-28",
+      "work-09"
+    ],
+    "speaking": "Warn a project manager about a risk without exaggerating it.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 8,
+    "title": "요구사항을 명확히 질문하기",
+    "ids": [
+      "daily-01",
+      "original-20",
+      "tech-02",
+      "original-27"
+    ],
+    "speaking": "Describe your research contribution.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 9,
+    "title": "제어 개념을 쉬운 말로 풀기",
+    "ids": [
+      "daily-21",
+      "daily-02",
+      "original-16",
+      "interview-01"
+    ],
+    "speaking": "Introduce a project by explaining its goal and your role.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 10,
+    "title": "답변에 구체적인 사례 넣기",
+    "ids": [
+      "daily-22",
+      "work-10",
+      "original-22",
+      "interview-10"
+    ],
+    "speaking": "Describe how you define ownership beyond finishing an assigned task.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 11,
+    "title": "의견을 정중하게 제안하기",
+    "ids": [
+      "daily-03",
+      "daily-23",
+      "work-01",
+      "tech-03"
+    ],
+    "speaking": "Describe a boundary case you would include in a test.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 12,
+    "title": "일정과 우선순위 설명하기",
+    "ids": [
+      "daily-04",
+      "daily-24",
+      "interview-02",
+      "work-11"
+    ],
+    "speaking": "Push back on an unrealistic deadline and offer an alternative.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 13,
+    "title": "가정과 증거를 구별하기",
+    "ids": [
+      "daily-05",
+      "tech-11",
+      "tech-04",
+      "interview-11"
+    ],
+    "speaking": "Explain a career move without criticizing your current employer.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 14,
+    "title": "예상치 못한 상황 이야기하기",
+    "ids": [
+      "daily-25",
+      "daily-06",
+      "work-02",
+      "interview-03"
+    ],
+    "speaking": "Give an example of how you learned an unfamiliar tool.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 15,
+    "title": "중간 점검: 해석 없이 말하기",
+    "ids": [
+      "daily-26",
+      "work-12",
+      "tech-12",
+      "interview-12"
+    ],
+    "speaking": "How do you balance technical depth with a delivery deadline?",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 16,
+    "title": "문제와 대응을 순서대로 설명하기",
+    "ids": [
+      "daily-07",
+      "daily-27",
+      "work-03",
+      "tech-05"
+    ],
+    "speaking": "Explain a problem that can occur between tasks with different periods.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 17,
+    "title": "핵심 표현을 내 경험에 적용하기",
+    "ids": [
+      "daily-08",
+      "daily-28",
+      "interview-04",
+      "work-13"
+    ],
+    "speaking": "Compare two designs with different maintenance costs.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 18,
+    "title": "비교할 때 같은 기준 사용하기",
+    "ids": [
+      "daily-09",
+      "tech-13",
+      "tech-06",
+      "interview-13"
+    ],
+    "speaking": "Use a real setback to explain how you changed your approach.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 19,
+    "title": "기술적 한계를 정확히 말하기",
+    "ids": [
+      "daily-29",
+      "daily-10",
+      "work-04",
+      "interview-05"
+    ],
+    "speaking": "Ask a question that helps you understand the actual work of the role.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 20,
+    "title": "다른 관점에 차분히 답하기",
+    "ids": [
+      "daily-30",
+      "work-14",
+      "tech-14",
+      "interview-14"
+    ],
+    "speaking": "Explain your research to a technically minded person outside your field.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 21,
+    "title": "결론을 먼저 말하고 근거 붙이기",
+    "ids": [
+      "daily-11",
+      "daily-31",
+      "work-05",
+      "tech-07"
+    ],
+    "speaking": "Explain an input constraint with a concrete example.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 22,
+    "title": "모르는 내용을 솔직하게 설명하기",
+    "ids": [
+      "daily-12",
+      "daily-32",
+      "interview-06",
+      "work-15"
+    ],
+    "speaking": "Help two colleagues identify the source of their disagreement.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 23,
+    "title": "불확실성을 포함해 결과 보고하기",
+    "ids": [
+      "daily-13",
+      "tech-15",
+      "tech-08",
+      "interview-15"
+    ],
+    "speaking": "Describe a team result while clearly identifying your personal contribution.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 24,
+    "title": "팀 성과와 내 기여 구분하기",
+    "ids": [
+      "daily-33",
+      "daily-14",
+      "work-06",
+      "interview-07"
+    ],
+    "speaking": "Describe how you gathered feedback from the users of your work.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 25,
+    "title": "60초 기술 면접 답변 만들기",
+    "ids": [
+      "daily-34",
+      "work-16",
+      "tech-16",
+      "interview-16"
+    ],
+    "speaking": "Explain how you use AI while maintaining engineering accountability.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 26,
+    "title": "변화를 구체적인 장면으로 설명하기",
+    "ids": [
+      "daily-15",
+      "daily-35",
+      "work-07",
+      "tech-09"
+    ],
+    "speaking": "What information should accompany an experimental result?",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 27,
+    "title": "질문을 받아 설명 보완하기",
+    "ids": [
+      "daily-16",
+      "daily-36",
+      "interview-08",
+      "work-17"
+    ],
+    "speaking": "Explain what should go into a useful design record.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 28,
+    "title": "제약과 상충관계를 균형 있게 말하기",
+    "ids": [
+      "daily-17",
+      "tech-17",
+      "tech-10",
+      "interview-17"
+    ],
+    "speaking": "What specific capability do you want to develop in your next role?",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 29,
+    "title": "실제 경험으로 답변 점검하기",
+    "ids": [
+      "daily-37",
+      "daily-18",
+      "work-08",
+      "interview-09"
+    ],
+    "speaking": "Close an interview by summarizing what interests you about the role.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 30,
+    "title": "마지막 점검: 내 이야기로 연결하기",
+    "ids": [
+      "daily-38",
+      "work-18",
+      "tech-18",
+      "interview-18"
+    ],
+    "speaking": "Ask an interviewer how success will be evaluated beyond routine delivery.",
+    "guide": "핵심 답변 → 실제 사례 → 배운 점 순서로 45~60초 말하세요. 예문의 경험은 자신의 실제 경험에 맞게 바꾸세요."
+  },
+  {
+    "day": 31,
+    "title": "낯선 도시에서 길 찾기",
+    "ids": [
+      "extended-031-1",
+      "extended-031-2",
+      "extended-031-3",
+      "extended-031-4"
+    ],
+    "speaking": "Describe how you would find your way around an unfamiliar city.",
+    "guide": "이동 목적 → 선택한 경로 → 길을 잃었을 때의 대처 순서로 답하세요."
+  },
+  {
+    "day": 32,
+    "title": "여행 계획이 바뀌었을 때",
+    "ids": [
+      "extended-032-1",
+      "extended-032-2",
+      "extended-032-3",
+      "extended-032-4"
+    ],
+    "speaking": "Explain how you would adjust a trip after an unexpected delay.",
+    "guide": "원래 계획 → 예상치 못한 변화 → 대안과 이유를 연결하세요."
+  },
+  {
+    "day": 33,
+    "title": "생활 습관을 바꾸는 과정",
+    "ids": [
+      "extended-033-1",
+      "extended-033-2",
+      "extended-033-3",
+      "extended-033-4"
+    ],
+    "speaking": "Talk about a habit you want to build and how you would make it sustainable.",
+    "guide": "현재 습관 → 작은 변화 → 지속하기 위한 장치를 말하세요."
+  },
+  {
+    "day": 34,
+    "title": "취미를 설명하고 권하기",
+    "ids": [
+      "extended-034-1",
+      "extended-034-2",
+      "extended-034-3",
+      "extended-034-4"
+    ],
+    "speaking": "Recommend a hobby while explaining who might enjoy it and why.",
+    "guide": "취미 소개 → 매력적인 이유 → 처음 시작하는 방법을 설명하세요."
+  },
+  {
+    "day": 35,
+    "title": "친구와 일정 조율하기",
+    "ids": [
+      "extended-035-1",
+      "extended-035-2",
+      "extended-035-3",
+      "extended-035-4"
+    ],
+    "speaking": "Arrange a meeting with a friend while balancing different preferences.",
+    "guide": "만남 제안 → 상대 사정 확인 → 구체적인 합의로 마무리하세요."
+  },
+  {
+    "day": 36,
+    "title": "구매 경험과 문제 해결",
+    "ids": [
+      "extended-036-1",
+      "extended-036-2",
+      "extended-036-3",
+      "extended-036-4"
+    ],
+    "speaking": "Describe a purchase problem and ask for a reasonable solution.",
+    "guide": "구매 상황 → 구체적인 문제 → 원하는 해결책을 차분하게 말하세요."
+  },
+  {
+    "day": 37,
+    "title": "집과 동네 소개하기",
+    "ids": [
+      "extended-037-1",
+      "extended-037-2",
+      "extended-037-3",
+      "extended-037-4"
+    ],
+    "speaking": "Describe your neighborhood and explain how it affects your daily life.",
+    "guide": "동네 특징 → 생활에 주는 영향 → 바꾸고 싶은 점을 설명하세요."
+  },
+  {
+    "day": 38,
+    "title": "휴식과 주말 계획",
+    "ids": [
+      "extended-038-1",
+      "extended-038-2",
+      "extended-038-3",
+      "extended-038-4"
+    ],
+    "speaking": "Explain what a restful weekend looks like for you.",
+    "guide": "바쁜 한 주 → 휴식 방식 → 다음 주에 주는 효과를 연결하세요."
+  },
+  {
+    "day": 39,
+    "title": "음식 취향과 식사 약속",
+    "ids": [
+      "extended-039-1",
+      "extended-039-2",
+      "extended-039-3",
+      "extended-039-4"
+    ],
+    "speaking": "Recommend a meal and respond to someone with different preferences.",
+    "guide": "선호 음식 → 추천 이유 → 상대 취향을 반영한 대안을 말하세요."
+  },
+  {
+    "day": 40,
+    "title": "디지털 생활과 집중",
+    "ids": [
+      "extended-040-1",
+      "extended-040-2",
+      "extended-040-3",
+      "extended-040-4"
+    ],
+    "speaking": "Explain how you manage distractions from digital devices.",
+    "guide": "불편한 상황 → 조정한 사용 방식 → 변화나 한계를 말하세요."
+  },
+  {
+    "day": 41,
+    "title": "새로운 것을 배우는 경험",
+    "ids": [
+      "extended-041-1",
+      "extended-041-2",
+      "extended-041-3",
+      "extended-041-4"
+    ],
+    "speaking": "Describe how you approach learning something unfamiliar.",
+    "guide": "배우려는 이유 → 어려운 부분 → 활용한 학습 방법을 말하세요."
+  },
+  {
+    "day": 42,
+    "title": "의견을 조심스럽게 표현하기",
+    "ids": [
+      "extended-042-1",
+      "extended-042-2",
+      "extended-042-3",
+      "extended-042-4"
+    ],
+    "speaking": "Discuss a personal preference while acknowledging another point of view.",
+    "guide": "내 의견 → 이유 → 상대 관점 인정 → 공통점을 찾으세요."
+  },
+  {
+    "day": 43,
+    "title": "회의의 목적과 범위 정하기",
+    "ids": [
+      "extended-043-1",
+      "extended-043-2",
+      "extended-043-3",
+      "extended-043-4"
+    ],
+    "speaking": "Open a meeting and guide the discussion toward a clear decision.",
+    "guide": "회의 목적 → 다룰 범위 → 결정해야 할 사항을 먼저 제시하세요."
+  },
+  {
+    "day": 44,
+    "title": "업무 우선순위 협의하기",
+    "ids": [
+      "extended-044-1",
+      "extended-044-2",
+      "extended-044-3",
+      "extended-044-4"
+    ],
+    "speaking": "Negotiate priorities when several requests compete for your time.",
+    "guide": "들어온 요청 → 시간 제약 → 우선순위 기준과 제안을 말하세요."
+  },
+  {
+    "day": 45,
+    "title": "진행 상황과 지연 알리기",
+    "ids": [
+      "extended-045-1",
+      "extended-045-2",
+      "extended-045-3",
+      "extended-045-4"
+    ],
+    "speaking": "Give a concise status update that includes a risk and a next step.",
+    "guide": "완료한 일 → 남은 문제 → 영향 → 다음 확인 시점을 말하세요."
+  },
+  {
+    "day": 46,
+    "title": "피드백을 주고받기",
+    "ids": [
+      "extended-046-1",
+      "extended-046-2",
+      "extended-046-3",
+      "extended-046-4"
+    ],
+    "speaking": "Give specific feedback and respond to feedback without becoming defensive.",
+    "guide": "관찰한 행동 → 영향 → 개선 제안 → 상대 의견을 연결하세요."
+  },
+  {
+    "day": 47,
+    "title": "업무 인수인계와 문서화",
+    "ids": [
+      "extended-047-1",
+      "extended-047-2",
+      "extended-047-3",
+      "extended-047-4"
+    ],
+    "speaking": "Hand over a task so another person can continue it confidently.",
+    "guide": "현재 상태 → 다음 행동 → 주의점 → 참고 위치를 설명하세요."
+  },
+  {
+    "day": 48,
+    "title": "협업 방식 개선하기",
+    "ids": [
+      "extended-048-1",
+      "extended-048-2",
+      "extended-048-3",
+      "extended-048-4"
+    ],
+    "speaking": "Propose a practical improvement to the way a team works together.",
+    "guide": "반복되는 문제 → 원인 가설 → 작은 실험 → 확인 방법을 제안하세요."
+  },
+  {
+    "day": 49,
+    "title": "요구사항을 검증 가능한 말로 바꾸기",
+    "ids": [
+      "extended-049-1",
+      "extended-049-2",
+      "extended-049-3",
+      "extended-049-4"
+    ],
+    "speaking": "Explain how you would turn a vague technical request into a testable requirement.",
+    "guide": "모호한 표현 → 필요한 조건 → 관찰할 수 있는 판정 기준을 제시하세요."
+  },
+  {
+    "day": 50,
+    "title": "센서와 측정값 해석하기",
+    "ids": [
+      "extended-050-1",
+      "extended-050-2",
+      "extended-050-3",
+      "extended-050-4"
+    ],
+    "speaking": "Describe how you would investigate a questionable measurement.",
+    "guide": "관찰값 → 가능한 원인 → 비교 측정 → 판단의 한계를 설명하세요."
+  },
+  {
+    "day": 51,
+    "title": "문제 원인 가설 좁히기",
+    "ids": [
+      "extended-051-1",
+      "extended-051-2",
+      "extended-051-3",
+      "extended-051-4"
+    ],
+    "speaking": "Explain a systematic approach to investigating an intermittent technical issue.",
+    "guide": "증상 → 재현 조건 → 가설 → 다음 검증 순서로 설명하세요."
+  },
+  {
+    "day": 52,
+    "title": "시뮬레이션 결과 설명하기",
+    "ids": [
+      "extended-052-1",
+      "extended-052-2",
+      "extended-052-3",
+      "extended-052-4"
+    ],
+    "speaking": "Present a simulation result while being clear about its assumptions and limits.",
+    "guide": "모델 목적 → 가정 → 관찰 결과 → 실제 검증할 사항을 말하세요."
+  },
+  {
+    "day": 53,
+    "title": "변경 사항과 검증 범위 전달하기",
+    "ids": [
+      "extended-053-1",
+      "extended-053-2",
+      "extended-053-3",
+      "extended-053-4"
+    ],
+    "speaking": "Explain a technical change and describe how you would verify it.",
+    "guide": "변경 이유 → 변경 범위 → 확인할 동작 → 남은 위험을 말하세요."
+  },
+  {
+    "day": 54,
+    "title": "비전문가에게 기술 설명하기",
+    "ids": [
+      "extended-054-1",
+      "extended-054-2",
+      "extended-054-3",
+      "extended-054-4"
+    ],
+    "speaking": "Explain a technical limitation to someone without your specialist background.",
+    "guide": "상대의 목적 → 쉬운 비유 또는 예시 → 영향 → 선택지를 설명하세요."
+  },
+  {
+    "day": 55,
+    "title": "경험을 과장 없이 소개하기",
+    "ids": [
+      "extended-055-1",
+      "extended-055-2",
+      "extended-055-3",
+      "extended-055-4"
+    ],
+    "speaking": "Introduce your relevant experience and distinguish personal work from team outcomes.",
+    "guide": "맡은 역할 → 직접 한 행동 → 팀과의 연결을 실제 경험으로 말하세요."
+  },
+  {
+    "day": 56,
+    "title": "문제 해결 경험 구조화하기",
+    "ids": [
+      "extended-056-1",
+      "extended-056-2",
+      "extended-056-3",
+      "extended-056-4"
+    ],
+    "speaking": "Describe a real problem you investigated and explain your reasoning.",
+    "guide": "문제 → 근거 수집 → 판단 → 결과 또는 남은 한계 순서로 답하세요."
+  },
+  {
+    "day": 57,
+    "title": "실수와 배움 이야기하기",
+    "ids": [
+      "extended-057-1",
+      "extended-057-2",
+      "extended-057-3",
+      "extended-057-4"
+    ],
+    "speaking": "Discuss a real mistake and the practical change you made afterward.",
+    "guide": "실수의 맥락 → 내 책임 → 수정 행동 → 재발 방지 방법을 말하세요."
+  },
+  {
+    "day": 58,
+    "title": "다른 의견과 갈등 다루기",
+    "ids": [
+      "extended-058-1",
+      "extended-058-2",
+      "extended-058-3",
+      "extended-058-4"
+    ],
+    "speaking": "Describe how you handled a disagreement with a colleague.",
+    "guide": "서로의 관점 → 판단 기준 → 대화나 검증 → 합의 또는 배운 점을 말하세요."
+  },
+  {
+    "day": 59,
+    "title": "배움과 성장 가능성 설명하기",
+    "ids": [
+      "extended-059-1",
+      "extended-059-2",
+      "extended-059-3",
+      "extended-059-4"
+    ],
+    "speaking": "Explain how you would learn a skill required for a new role.",
+    "guide": "현재 수준 → 학습 방법 → 피드백 → 실무 적용 계획을 답하세요."
+  },
+  {
+    "day": 60,
+    "title": "지원 동기와 역질문 다듬기",
+    "ids": [
+      "extended-060-1",
+      "extended-060-2",
+      "extended-060-3",
+      "extended-060-4"
+    ],
+    "speaking": "Explain what you seek in a role and ask thoughtful questions about the team.",
+    "guide": "관심 업무 → 실제 근거 → 성장 방향 → 확인하고 싶은 질문을 말하세요."
+  }
+]

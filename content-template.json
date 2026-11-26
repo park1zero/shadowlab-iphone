@@ -1,0 +1,14 @@
+[
+  {
+    "id": "custom-example-01",
+    "topic": "업무",
+    "level": "B2",
+    "title": "Checking an assumption",
+    "en": "Could we check this assumption with a small test before changing the rest of the design?",
+    "ko": "설계의 나머지 부분을 바꾸기 전에 작은 시험으로 이 가정을 확인해 볼 수 있을까요?",
+    "chunk": "check this assumption",
+    "chunkKo": "이 가정을 확인하다",
+    "prompt": "Suggest a quick test to resolve an uncertainty at work.",
+    "tip": "ASSUMPTION과 SMALL TEST를 강조하고 before 앞에서 짧게 쉬세요."
+  }
+]
